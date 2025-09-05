@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Room Booking</title>
+	<link rel="icon" type="image/x-icon" href="C:\Users\HP250\OneDrive\Documents\HTML\icons8-hotel-check-out-50.png">
+</head>
+<body style="background-color: beige;border:5px dotted black; font-family:MonoSpace;">
+    <h1 style="text-align: center;background-color: beige; border: 2px dashed black">Hotel Room Booking
+    </h1>
+    <marquee behavior="scroll" direction="left" scrollamount="10">
+        <h1 style="color:red;"><i>🔥Welcome to Our Hotel!!!!!🔥</i></h1>
+    </marquee>
+    <form method="post" enctype="multipart/form-data">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+        <br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <br><br>
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" name="phone" required>
+        <br><br>
+        <label for="Adar">Adar Number:</label>
+        <input type="tel" id="Adar" name="Adar" required>
+        <br><br>
+        <label for="arrival">Arrival Date:</label>
+        <input type="date" id="arrival" name="arrival" required>
+        <br><br>
+        <label for="departure">Departure Date:</label>
+        <input type="date" id="departure" name="departure" required>
+        <br><br>
+        <label for="members">Room Members:</label>
+        <input type="checkbox" name="members" value="1">1
+        <input type="checkbox" name="members" value="2">2
+        <input type="checkbox" name="members" value="3">3
+        <input type="checkbox" name="members" value="4">4
+        <input type="checkbox" name="members" value="more than 4">more than 4
+        <br><br>
+        <label for="roomtype">Room Type:</label>
+        <select id="roomtype" name="roomtype" required>
+            <option value="">Select Room Type</option>
+            <option value="single">Single</option>
+            <option value="double">Double</option>
+            <option value="suite">Suite</option>
+        </select>
+        <br><br>
+        <label for="comment">Comment:</label>
+        <textarea id="comment" name="comment" rows="4" cols="30" placeholder="Enter your comment"></textarea>
+        <br><br>
+        <label for="file">File Upload:</label>
+        <input type="file" id="file" name="file">
+        <br><br>
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>
